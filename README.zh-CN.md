@@ -13,6 +13,8 @@
   <a href="https://cicada.indaloop.app"><img src="https://img.shields.io/badge/官网-cicada.indaloop.app-E8552B?style=for-the-badge" alt="官网 cicada.indaloop.app" height="36"></a>
   &nbsp;
   <a href="https://cicada.indaloop.app/download/"><img src="https://img.shields.io/badge/下载-Mac%20·%20Windows%20·%20Linux%20·%20Android-15171C?style=for-the-badge" alt="下载 Mac、Windows、Linux、Android 版" height="36"></a>
+  &nbsp;
+  <a href="https://x.com/wquguru"><img src="https://img.shields.io/badge/关注-@wquguru-000000?style=for-the-badge&logo=x&logoColor=white" alt="在 X 上关注 @wquguru" height="36"></a>
 </p>
 
 <p align="center">
@@ -22,6 +24,8 @@
   <img src="https://img.shields.io/badge/Android-10%2B-black" alt="Android 10+">
   <img src="https://img.shields.io/badge/license-Apache--2.0-blue" alt="Apache-2.0">
 </p>
+
+<p align="center">⭐ 觉得有用请点个 Star，方便随时找回</p>
 
 <p align="center"><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a></p>
 
@@ -68,7 +72,7 @@ Mac 上点按钮旁的小箭头能单独换麦克风（比如 iPhone 或会议�
 
 Mac 上还能在“设置 › 同声传译”打开“不用按键”：听会时直接开口，会议声音会自动压低，停顿 1 秒后译文就说出去。打开麦克风时它会暂停，身边有人时也建议改回按键，免得把别人的话当成你。
 
-开启后会把系统麦克风切到一键下载安装的虚拟驱动 BlackHole 2ch。填了 Ling API key 可以用自然人声，或用 8 到 30 秒录音克隆你自己的声音；不填也能用 Mac 自带语音。
+开启后会把系统麦克风切到一键下载安装的虚拟驱动 BlackHole 2ch。填了 Ling API key 可以用自然人声，或用 8 到 30 秒录音克隆你自己的声音；不填也能用 Mac 自带语音。Windows、Linux 的同传和 Android 的面对面也能用你自己的声音，填了 Ling key 后录 10 到 15 秒即可。
 
 <p align="center">
   <img src="docs/interpreting.png" width="640" alt="同声传译设置页，包含按住右 Option 键说话、目标语言、Ming 声音试听与本机声音选择">
@@ -76,9 +80,9 @@ Mac 上还能在“设置 › 同声传译”打开“不用按键”：听会�
 
 ### 会议记录
 
-双语记录、纪要和原始录音都存在本机。点任意一句就能从那儿回放，文字跟着高亮滚动。本机声纹模型会自动区分说话人（填了 Ling key 会填上名字），认错了随时改名或合并。目前记录里的你只包含按住说话键说的话，会上直接开口的部分见[路线图](#路线图)。
+双语记录、纪要和原始录音都存在本机。点任意一句就能从那儿回放，文字跟着高亮滚动。本机声纹模型会自动区分说话人（填了 Ling key 会填上名字），认错了随时改名或合并。Mac 上给说话人写上名字后点“记住这个声音”（先确认对方知道），以后的会议会直接认出这个人；声纹只存在本机，可在“设置 › 通用 › 记住说话人”里管理和删除。目前记录里的你只包含按住说话键说的话，会上直接开口的部分见[路线图](#路线图)。
 
-会后可以补生成纪要，导出 Markdown、Word 和 SRT 字幕，或者点“文件 › 导入录音或视频…”转写本地音视频。打开“设置 › 通用 › 存到文件夹”后，每场会议还会自动存成 Markdown（开头带给 agent 读的 frontmatter）放进 Obsidian 库等文件夹，改名或重新整理后文件跟着更新。
+会后可以补生成纪要，在主窗口点一下总结、结论或待办直接改，语言选错了用录音“重新转写”，导出 Markdown、Word 和 SRT 字幕，或者点“文件 › 导入录音或视频…”转写本地音视频。Mac 上“复制纪要”（⇧⌘C）贴进飞书、Notion、Word 时标题、列表和鱼骨图都在，贴进聊天框是 Markdown。打开“设置 › 通用 › 存到文件夹”后，每场会议还会自动存成 Markdown（开头带给 agent 读的 frontmatter）放进 Obsidian 库等文件夹，改名或重新整理后文件跟着更新。
 
 点“分享…”能生成纪要链接（可选带上双语全文），支持设有效期和密码，上传前会自动拦截密钥、未公开公司信息等敏感内容。
 
@@ -161,7 +165,7 @@ Mac 版用到什么功能才要什么权限，拒了也不耽误别的功能：
 
 - **记录我的发言**：开会时持续听麦克风并消除回声，把你直接开口说的话也记进记录和纪要。
 - **正式签名与公证**：Mac 和 Windows 安装包加上正式签名与公证，不再弹窗拦截，AI key 放回系统钥匙串。
-- **声纹识别**：在本机记住常开会同事的声音，下次自动认出。
+- **其他平台的声纹识别**：Mac 已能记住常开会同事的声音、下次自动认出，Windows、Linux 和 Android 随后跟上。
 - **不用 key 也有纪要**：在支持的 Mac 上用 Apple 本机模型整理纪要。
 - **Android 上架应用商店**：不用再手动装 APK。
 - **iPhone 和 iPad**：先做听会议室、面对面互译和会议记录。

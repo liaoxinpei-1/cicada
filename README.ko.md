@@ -13,6 +13,8 @@
   <a href="https://cicada.indaloop.app/ko/"><img src="https://img.shields.io/badge/%EC%9B%B9%EC%82%AC%EC%9D%B4%ED%8A%B8-cicada.indaloop.app-E8552B?style=for-the-badge" alt="웹사이트: cicada.indaloop.app" height="36"></a>
   &nbsp;
   <a href="https://cicada.indaloop.app/ko/download/"><img src="https://img.shields.io/badge/%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-Mac%20·%20Windows%20·%20Linux%20·%20Android-15171C?style=for-the-badge" alt="Mac, Windows, Linux, Android 다운로드" height="36"></a>
+  &nbsp;
+  <a href="https://x.com/wquguru"><img src="https://img.shields.io/badge/%ED%8C%94%EB%A1%9C%EC%9A%B0-@wquguru-000000?style=for-the-badge&logo=x&logoColor=white" alt="X에서 @wquguru 팔로우" height="36"></a>
 </p>
 
 <p align="center">
@@ -22,6 +24,8 @@
   <img src="https://img.shields.io/badge/Android-10%2B-black" alt="Android 10+">
   <img src="https://img.shields.io/badge/%EB%9D%BC%EC%9D%B4%EC%84%A0%EC%8A%A4-Apache--2.0-blue" alt="Apache-2.0">
 </p>
+
+<p align="center">⭐ 쓸 만하다면 나중에 다시 찾기 쉽게 Star를 눌러 주세요</p>
 
 <p align="center"><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a></p>
 
@@ -68,7 +72,7 @@ Mac에서는 버튼 옆 작은 화살표로 마이크(iPhone이나 회의용 마
 
 Mac에서는 "설정 › 동시통역"에서 "키 없이 말하기"를 켤 수도 있습니다. 회의를 듣는 동안 그냥 말을 꺼내면 회의 소리가 자동으로 줄고, 1초 멈추면 번역이 전달됩니다. 마이크를 켜 둔 동안에는 일시 정지되며, 주변에 사람이 있으면 다른 사람의 말이 내 말로 처리되지 않도록 다시 키 입력 방식으로 바꾸는 것이 좋습니다.
 
-기능을 켜면 클릭 한 번으로 내려받아 설치하는 가상 드라이버 BlackHole 2ch로 시스템 마이크를 전환합니다. Ling API 키를 입력하면 자연스러운 음성을 쓰거나 8~30초 녹음으로 내 목소리를 복제할 수 있고, 입력하지 않아도 Mac 기본 음성을 쓸 수 있습니다.
+기능을 켜면 클릭 한 번으로 내려받아 설치하는 가상 드라이버 BlackHole 2ch로 시스템 마이크를 전환합니다. Ling API 키를 입력하면 자연스러운 음성을 쓰거나 8~30초 녹음으로 내 목소리를 복제할 수 있고, 입력하지 않아도 Mac 기본 음성을 쓸 수 있습니다. Windows와 Linux의 동시통역, Android의 대면 모드에서도 Ling API 키가 있으면 10~15초 녹음으로 내 목소리를 쓸 수 있습니다.
 
 <p align="center">
   <img src="docs/interpreting.png" width="640" alt="오른쪽 Option 말하기 키, 대상 언어, Ming 음성 미리 듣기, macOS 음성이 표시된 동시통역 설정 화면">
@@ -76,9 +80,9 @@ Mac에서는 "설정 › 동시통역"에서 "키 없이 말하기"를 켤 수�
 
 ### 회의 기록
 
-이중 언어 기록, 회의록, 원본 녹음은 모두 기기에 저장됩니다. 아무 문장이나 클릭하면 그 위치부터 다시 들을 수 있고, 글자가 강조되며 함께 스크롤됩니다. 기기 내 성문 모델이 화자를 자동으로 구분하며(Ling 키가 있으면 이름도 채움), 잘못 구분되면 언제든 이름을 바꾸거나 합칠 수 있습니다. 현재 기록에 남는 내 발언은 말하기 키를 누르고 말한 내용뿐이며, 회의에서 바로 말한 부분은 [로드맵](#로드맵)을 참고하세요.
+이중 언어 기록, 회의록, 원본 녹음은 모두 기기에 저장됩니다. 아무 문장이나 클릭하면 그 위치부터 다시 들을 수 있고, 글자가 강조되며 함께 스크롤됩니다. 기기 내 성문 모델이 화자를 자동으로 구분하며(Ling 키가 있으면 이름도 채움), 잘못 구분되면 언제든 이름을 바꾸거나 합칠 수 있습니다. Mac에서는 화자에게 이름을 붙이고 "이 목소리 기억"을 누르면(먼저 상대에게 알려 주세요) 이후 회의에서 바로 알아봅니다. 성문은 이 Mac에만 저장되며 "설정 › 일반 › 발화자 기억"에서 관리하거나 삭제할 수 있습니다. 현재 기록에 남는 내 발언은 말하기 키를 누르고 말한 내용뿐이며, 회의에서 바로 말한 부분은 [로드맵](#로드맵)을 참고하세요.
 
-회의 후 회의록을 추가로 생성하고 Markdown, Word, SRT 자막으로 내보내거나, "파일 › 녹음 또는 동영상 가져오기…"로 로컬 오디오·비디오를 변환할 수 있습니다. "설정 › 일반 › 폴더에 저장"을 켜면 회의마다 Markdown(앞부분에 에이전트용 frontmatter 포함)으로 Obsidian 보관함 등의 폴더에 자동 저장되고, 이름을 바꾸거나 다시 정리하면 파일도 함께 갱신됩니다.
+회의 후 회의록을 추가로 생성하거나 메인 창에서 요약·결론·할 일을 클릭해 바로 고치고, 언어를 잘못 골랐다면 녹음으로 "다시 받아쓰기"를 할 수 있으며, Markdown, Word, SRT 자막으로 내보내거나, "파일 › 녹음 또는 동영상 가져오기…"로 로컬 오디오·비디오를 변환할 수 있습니다. Mac의 "회의록 복사하기"(⇧⌘C)는 Feishu, Notion, Word에 붙이면 제목·목록·피시본 다이어그램이 그대로 들어가고, 채팅창에는 Markdown으로 붙습니다. "설정 › 일반 › 폴더에 저장"을 켜면 회의마다 Markdown(앞부분에 에이전트용 frontmatter 포함)으로 Obsidian 보관함 등의 폴더에 자동 저장되고, 이름을 바꾸거나 다시 정리하면 파일도 함께 갱신됩니다.
 
 "공유…"를 누르면 회의록 링크(선택 시 이중 언어 전문 포함)를 만들 수 있으며, 유효 기간과 비밀번호 설정을 지원합니다. 업로드 전에는 키나 미공개 회사 정보 같은 민감한 내용을 자동으로 차단합니다.
 
@@ -161,7 +165,7 @@ Android 10 이상이 필요합니다. `Cicada-<버전>-Android.apk`를 내려받
 
 - **내 발언 기록**: 회의 중 반향을 제거하며 마이크를 계속 들어, 내가 직접 입을 열어 말한 내용도 기록과 회의록에 포함.
 - **정식 서명 및 공증**: Mac과 Windows 설치 파일에 정식 서명과 공증을 추가해 차단 팝업을 없애고 AI 키를 시스템 키체인에 보관.
-- **성문 인식**: 자주 회의하는 동료의 목소리를 기기에 기억해 다음번에 자동으로 인식.
+- **다른 플랫폼의 성문 인식**: Mac은 이미 자주 회의하는 동료의 목소리를 기억해 다음 회의에서 자동으로 인식합니다. Windows, Linux, Android도 이어서 지원.
 - **키 없이 쓰는 회의록**: 지원되는 Mac에서 Apple 기기 내 모델로 회의록 정리.
 - **Android 앱 스토어 출시**: APK를 수동으로 설치할 필요 없음.
 - **iPhone 및 iPad**: 회의실 듣기, 대면 통역, 회의 기록부터 지원.
